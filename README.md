@@ -40,6 +40,7 @@
 <tr><td><b>📡 ISP &amp; Telecom</b></td><td>ระบบผู้ให้บริการอินเทอร์เน็ต — สมัครใช้บริการออนไลน์, ใบแจ้งหนี้/statement, ระบบ WiFi, mobile app สำหรับลูกค้า</td></tr>
 <tr><td><b>🏭 Industrial &amp; SCADA</b></td><td>เชื่อมข้อมูลจากสายการผลิต ทำรายงานอัตโนมัติให้โรงงาน</td></tr>
 <tr><td><b>📦 ERP &amp; Inventory</b></td><td>ระบบบริหารสต็อกและงานหลังบ้านสำหรับธุรกิจ</td></tr>
+<tr><td><b>♻️ Legacy Modernization</b></td><td>ย้ายระบบเก่าขึ้นของใหม่ — .NET Framework → .NET 10, ASPX / MVC → Next.js / React, ASMX → REST API, แอป Hybrid / Native / WebView → Flutter, Windows Server → Linux</td></tr>
 <tr><td><b>🏥 Enterprise Integration</b></td><td>เชื่อมระบบองค์กรขนาดใหญ่เข้าด้วยกันผ่าน API gateway บน edge platform, เชื่อมต่อ SAP B1 ชิวๆ</td></tr>
 </table>
 
@@ -102,9 +103,13 @@
 ## 🤝 ร่วมงานกันได้แบบไหน / How we can work together
 
 - **มีโจทย์ธุรกิจ อยากได้ระบบ** — คุยกันได้ตั้งแต่ยังไม่มีสเปก ผมช่วยตีโจทย์ ประเมินขอบเขตและงบให้เห็นภาพก่อนเริ่ม
-- **มีระบบเดิมอยู่แล้ว แต่ไปต่อไม่ไหว** — รับตรวจสุขภาพระบบ วางแผนปรับปรุงหรือย้ายแพลตฟอร์ม
+- **มีระบบเดิมอยู่แล้ว แต่ไปต่อไม่ไหว** — ย้ายขึ้นเทคโนโลยีปัจจุบันทีละส่วน เทียบผลกับของเดิมก่อนสลับ ธุรกิจไม่ต้องหยุด
   - [อัปเกรดระบบ .NET Framework เป็น .NET 10](https://atevo.co/dotnet-upgrade)
+  - [ย้าย ASP.NET WebForms / MVC เป็น Next.js / React](https://atevo.co/aspnet-to-nextjs)
+  - [ย้าย Web Service ASMX เป็น REST API](https://atevo.co/asmx-to-rest-api)
   - [ย้ายเว็บ WordPress เป็น Next.js](https://atevo.co/wordpress-to-nextjs)
+  - [ย้ายแอป Hybrid, WebView หรือ Native แยกแพลตฟอร์ม เป็น Flutter](https://atevo.co/app-to-flutter)
+  - [ย้าย Windows Server เป็น Linux](https://atevo.co/windows-server-to-linux)
 - **กำลังหา CTO / Tech Advisor** — รับทั้งแบบเต็มเวลาและแบบ fractional/ที่ปรึกษา
 - **เป็น developer และอยากร่วมทีม** — ทีมเปิดรับคนที่อยากทำระบบจริงที่มีคนใช้งาน ทักมาคุยได้เลย
 
