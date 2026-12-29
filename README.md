@@ -132,11 +132,9 @@
 ## 📬 ติดต่อ / Get in touch
 
 <p>
-  <a href="mailto:thanapontee@hotmail.com"><img src="https://img.shields.io/badge/Email-thanapontee%40hotmail.com-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://atevo.co"><img src="https://img.shields.io/badge/Website-atevo.co-0B3D2E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website atevo.co"></a>
+  <a href="mailto:contact@atevo.co"><img src="https://img.shields.io/badge/Email-contact%40atevo.co-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/ateesoft/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <!-- มีเว็บบริษัทเมื่อไหร่ ใส่ URL แทน # แล้วเอา comment ออก
-  <a href="#"><img src="https://img.shields.io/badge/Website-Visit-0B3D2E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  -->
 </p>
 
 <!--
