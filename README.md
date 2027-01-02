@@ -20,7 +20,7 @@
 ออกแบบสถาปัตยกรรมได้เอง เขียนโค้ดเองได้ และพาทีมส่งมอบจนระบบขึ้นใช้งานจริงและอยู่รอดในระยะยาว
 
 > I sit between **business** and **engineering** — I can scope the client's problem,
-> design the architecture, write the code, and lead the team that ships and maintains it.
+> design the architecture, write the code, secure it, and lead the team that ships and maintains it.
 
 ---
 
@@ -30,6 +30,7 @@
 |---|---|
 | **🧭 Technology Leadership**<br>วางสถาปัตยกรรม เลือกเทคโนโลยี ตั้งมาตรฐานการทำงาน สร้างและนำทีมพัฒนา | **🤝 Business Development**<br>คุยโจทย์กับลูกค้า ทำข้อเสนอ ประเมินขอบเขตและความเสี่ยง ปิดงานและส่งต่อเข้าทีม |
 | **💡 IT Consulting**<br>ตรวจสุขภาพระบบเดิม วางแผนย้าย/ปรับปรุง ออกแบบ integration ระหว่างระบบ | **⚙️ Hands-on Engineering**<br>ยังลงมือเขียนเอง — API, ระบบหลังบ้าน, mobile app, งาน DevOps และ automation |
+| **🛡️ Cyber Security**<br>ตรวจว่าคนนอกเห็นอะไรของระบบ ปิดช่องโหว่ถึงในโค้ด วาง WAF / VPN และระบบเฝ้าระวัง โดยงานไม่ต้องหยุด | **🚗 Product**<br>สร้าง [CARMIO](https://carmio.net/) โปรแกรมอู่ซ่อมรถแบบ SaaS ที่เปิดให้อู่ใช้งานจริง — ออกแบบ เขียน และดูแลเอง |
 
 ---
 
@@ -41,6 +42,8 @@
 <tr><td><b>🏭 Industrial &amp; SCADA</b></td><td>เชื่อมข้อมูลจากสายการผลิต ทำรายงานอัตโนมัติให้โรงงาน</td></tr>
 <tr><td><b>📦 ERP &amp; Inventory</b></td><td>ระบบบริหารสต็อกและงานหลังบ้านสำหรับธุรกิจ</td></tr>
 <tr><td><b>♻️ Legacy Modernization</b></td><td>ย้ายระบบเก่าขึ้นของใหม่ — .NET Framework → .NET 10, ASPX / MVC → Next.js / React, ASMX → REST API, แอป Hybrid / Native / WebView → Flutter, Windows Server → Linux</td></tr>
+<tr><td><b>🛡️ Cyber Security</b></td><td>ดูแลความปลอดภัยของระบบที่ใช้งานจริง — WAF และ reverse proxy หน้าเว็บ, ปิดช่องโหว่ในโค้ดเดิม เช่น SQL Injection, ตรวจ attack surface, server hardening และ audit log, VPN ตามกลุ่มผู้ใช้, จัดการมือถือองค์กร (MDM)</td></tr>
+<tr><td><b>🚗 CARMIO (SaaS)</b></td><td>โปรแกรมอู่ซ่อมรถหลายร้าน แยกฐานข้อมูลต่อร้าน — ใบเสนอราคาถึงใบเสร็จ, โปรไฟล์ร้านและโพสต์ผลงาน, ตามลูกค้ากลับมา, สรุปร้านทุกเช้าทาง LINE, ประวัติการแก้ไข และ AI วิเคราะห์อาการรถ</td></tr>
 <tr><td><b>🏥 Enterprise Integration</b></td><td>เชื่อมระบบองค์กรขนาดใหญ่เข้าด้วยกันผ่าน API gateway บน edge platform, เชื่อมต่อ SAP B1 ชิวๆ</td></tr>
 </table>
 
@@ -86,6 +89,10 @@
   <td>Docker · Docker Compose · Caddy · Cloudflare Workers / Wrangler / GCP / Azure / AWS / On-Prem · Linux · Windows Services · PowerShell · monitoring และ alerting ที่เขียนเอง</td>
 </tr>
 <tr>
+  <td><b>Security</b></td>
+  <td>OWASP Top 10 · secure code review · WAF · NGINX / Cloudflare · server hardening (Windows / Linux) · audit log · VPN · MDM · backup และทดสอบกู้คืน</td>
+</tr>
+<tr>
   <td><b>Integration &amp; อื่น ๆ</b></td>
   <td>REST API gateway · SCADA / industrial data · Python (OCR, automation) · Firebase · Auth0 · Crystal Reports</td>
 </tr>
@@ -110,6 +117,8 @@
   - [ย้ายเว็บ WordPress เป็น Next.js](https://atevo.co/wordpress-to-nextjs)
   - [ย้ายแอป Hybrid, WebView หรือ Native แยกแพลตฟอร์ม เป็น Flutter](https://atevo.co/app-to-flutter)
   - [ย้าย Windows Server เป็น Linux](https://atevo.co/windows-server-to-linux)
+- **อยากรู้ว่าระบบปลอดภัยแค่ไหน** — ตรวจเฉพาะระบบที่เจ้าของอนุญาต แล้วแก้ให้จบ ไม่ใช่ส่งแค่รายงาน
+  - [Cyber Security ดูแลความปลอดภัยเว็บ API และเซิร์ฟเวอร์](https://atevo.co/cyber-security)
 - **กำลังหา CTO / Tech Advisor** — รับทั้งแบบเต็มเวลาและแบบ fractional/ที่ปรึกษา
 - **เป็น developer และอยากร่วมทีม** — ทีมเปิดรับคนที่อยากทำระบบจริงที่มีคนใช้งาน ทักมาคุยได้เลย
 
